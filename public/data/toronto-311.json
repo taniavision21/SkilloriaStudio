@@ -3,361 +3,366 @@
     "title": "311 Service Requests - Customer Initiated",
     "datasetUrl": "https://open.toronto.ca/dataset/311-service-requests-customer-initiated/",
     "resourceName": "311 Service Requests 2026",
-    "resourceUpdatedAt": "2026-10-08T20:00:18",
+    "resourceUpdatedAt": "2026-11-08T21:00:09",
     "year": 2026,
-    "generatedAt": "2026-10-11T00:04:37.732390+00:00",
+    "generatedAt": "2026-11-11T00:59:16.714438+00:00",
     "scopeNote": "This dataset covers customer-initiated requests captured by participating City divisions; it does not represent all 311 contacts.",
     "resolutionNote": "The published file has no completion timestamp, so request resolution time cannot be calculated."
   },
   "metrics": {
-    "totalRequests": 430607,
-    "completedRequests": 327567,
-    "completedShare": 0.7607,
-    "activeRequests": 56874,
-    "canceledRequests": 40112,
+    "totalRequests": 469724,
+    "completedRequests": 362001,
+    "completedShare": 0.7707,
+    "activeRequests": 56715,
+    "canceledRequests": 44243,
     "missingCreationDates": 0
   },
   "statuses": [
     {
       "name": "Completed",
-      "requests": 320075
+      "requests": 352790
     },
     {
       "name": "Cancelled",
-      "requests": 40112
+      "requests": 44243
     },
     {
       "name": "In Progress",
-      "requests": 34963
+      "requests": 34667
     },
     {
       "name": "New",
-      "requests": 21911
+      "requests": 22048
     },
     {
       "name": "Closed",
-      "requests": 7492
+      "requests": 9211
     },
     {
       "name": "Unknown",
-      "requests": 6054
+      "requests": 6765
     }
   ],
   "monthly": [
     {
       "month": "2026-01",
-      "requests": 59285,
-      "completed": 53101
+      "requests": 59284,
+      "completed": 53207
     },
     {
       "month": "2026-02",
       "requests": 45807,
-      "completed": 40063
+      "completed": 40231
     },
     {
       "month": "2026-03",
       "requests": 41518,
-      "completed": 34118
+      "completed": 34229
     },
     {
       "month": "2026-04",
-      "requests": 43773,
-      "completed": 35162
+      "requests": 43772,
+      "completed": 35421
     },
     {
       "month": "2026-05",
-      "requests": 47144,
-      "completed": 36019
+      "requests": 47141,
+      "completed": 36472
     },
     {
       "month": "2026-06",
-      "requests": 51712,
-      "completed": 37201
+      "requests": 51710,
+      "completed": 37932
     },
     {
       "month": "2026-07",
-      "requests": 47785,
-      "completed": 33527
+      "requests": 47778,
+      "completed": 34590
     },
     {
       "month": "2026-08",
-      "requests": 44144,
-      "completed": 29687
+      "requests": 44129,
+      "completed": 31217
     },
     {
       "month": "2026-09",
-      "requests": 49439,
-      "completed": 28689
+      "requests": 49343,
+      "completed": 33676
+    },
+    {
+      "month": "2026-10",
+      "requests": 39242,
+      "completed": 25026
     }
   ],
   "wards": [
     {
       "name": "Toronto-Danforth (14)",
-      "requests": 26329,
-      "completed": 19374,
-      "completedShare": 0.7358
+      "requests": 28629,
+      "completed": 21352,
+      "completedShare": 0.7458
     },
     {
       "name": "Davenport (09)",
-      "requests": 24353,
-      "completed": 18752,
-      "completedShare": 0.77
+      "requests": 26522,
+      "completed": 20635,
+      "completedShare": 0.778
     },
     {
       "name": "University-Rosedale (11)",
-      "requests": 23632,
-      "completed": 17073,
-      "completedShare": 0.7225
+      "requests": 25975,
+      "completed": 19075,
+      "completedShare": 0.7344
     },
     {
       "name": "Beaches-East York (19)",
-      "requests": 22758,
-      "completed": 17393,
-      "completedShare": 0.7643
+      "requests": 24680,
+      "completed": 19166,
+      "completedShare": 0.7766
     },
     {
       "name": "Etobicoke-Lakeshore (03)",
-      "requests": 21910,
-      "completed": 16786,
-      "completedShare": 0.7661
+      "requests": 24022,
+      "completed": 18759,
+      "completedShare": 0.7809
     },
     {
       "name": "Eglinton-Lawrence (08)",
-      "requests": 21860,
-      "completed": 16650,
-      "completedShare": 0.7617
+      "requests": 23760,
+      "completed": 18395,
+      "completedShare": 0.7742
     },
     {
       "name": "Parkdale-High Park (04)",
-      "requests": 21247,
-      "completed": 16464,
-      "completedShare": 0.7749
+      "requests": 23342,
+      "completed": 18331,
+      "completedShare": 0.7853
     },
     {
       "name": "Toronto-St. Paul's (12)",
-      "requests": 20711,
-      "completed": 15751,
-      "completedShare": 0.7605
+      "requests": 22495,
+      "completed": 17440,
+      "completedShare": 0.7753
     },
     {
       "name": "Spadina-Fort York (10)",
-      "requests": 19118,
-      "completed": 13423,
-      "completedShare": 0.7021
+      "requests": 20881,
+      "completed": 14988,
+      "completedShare": 0.7178
     },
     {
       "name": "Scarborough Southwest (20)",
-      "requests": 18708,
-      "completed": 14206,
-      "completedShare": 0.7594
+      "requests": 20321,
+      "completed": 15543,
+      "completedShare": 0.7649
     },
     {
       "name": "Etobicoke Centre (02)",
-      "requests": 18375,
-      "completed": 14437,
-      "completedShare": 0.7857
+      "requests": 19853,
+      "completed": 15817,
+      "completedShare": 0.7967
     },
     {
       "name": "York Centre (06)",
-      "requests": 17829,
-      "completed": 13890,
-      "completedShare": 0.7791
-    },
-    {
-      "name": "York South-Weston (05)",
-      "requests": 17759,
-      "completed": 13962,
-      "completedShare": 0.7862
+      "requests": 19688,
+      "completed": 15587,
+      "completedShare": 0.7917
     },
     {
       "name": "Toronto Centre (13)",
-      "requests": 17551,
-      "completed": 12408,
-      "completedShare": 0.707
+      "requests": 19241,
+      "completed": 13804,
+      "completedShare": 0.7174
+    },
+    {
+      "name": "York South-Weston (05)",
+      "requests": 19216,
+      "completed": 15298,
+      "completedShare": 0.7961
     },
     {
       "name": "Don Valley West (15)",
-      "requests": 16815,
-      "completed": 13086,
-      "completedShare": 0.7782
+      "requests": 18464,
+      "completed": 14489,
+      "completedShare": 0.7847
     },
     {
       "name": "Scarborough-Rouge Park (25)",
-      "requests": 15417,
-      "completed": 11493,
-      "completedShare": 0.7455
+      "requests": 16652,
+      "completed": 12604,
+      "completedShare": 0.7569
     },
     {
       "name": "Scarborough Centre (21)",
-      "requests": 15059,
-      "completed": 11410,
-      "completedShare": 0.7577
+      "requests": 16471,
+      "completed": 12522,
+      "completedShare": 0.7602
     },
     {
       "name": "Willowdale (18)",
-      "requests": 13141,
-      "completed": 9995,
-      "completedShare": 0.7606
-    },
-    {
-      "name": "Etobicoke North (01)",
-      "requests": 12833,
-      "completed": 10162,
-      "completedShare": 0.7919
+      "requests": 14325,
+      "completed": 10958,
+      "completedShare": 0.765
     },
     {
       "name": "Scarborough-Guildwood (24)",
-      "requests": 12476,
-      "completed": 9508,
-      "completedShare": 0.7621
+      "requests": 13973,
+      "completed": 10828,
+      "completedShare": 0.7749
     },
     {
-      "name": "Humber River-Black Creek (07)",
-      "requests": 10998,
-      "completed": 8433,
-      "completedShare": 0.7668
+      "name": "Etobicoke North (01)",
+      "requests": 13969,
+      "completed": 11250,
+      "completedShare": 0.8054
     },
     {
       "name": "Don Valley North (17)",
-      "requests": 10992,
-      "completed": 8581,
-      "completedShare": 0.7807
+      "requests": 12036,
+      "completed": 9480,
+      "completedShare": 0.7876
+    },
+    {
+      "name": "Humber River-Black Creek (07)",
+      "requests": 11910,
+      "completed": 9226,
+      "completedShare": 0.7746
     },
     {
       "name": "Scarborough-Agincourt (22)",
-      "requests": 10787,
-      "completed": 8449,
-      "completedShare": 0.7833
+      "requests": 11635,
+      "completed": 9121,
+      "completedShare": 0.7839
     },
     {
       "name": "Scarborough North (23)",
-      "requests": 10032,
-      "completed": 7915,
-      "completedShare": 0.789
+      "requests": 10854,
+      "completed": 8608,
+      "completedShare": 0.7931
     },
     {
       "name": "Don Valley East (16)",
-      "requests": 9906,
-      "completed": 7956,
-      "completedShare": 0.8031
+      "requests": 10797,
+      "completed": 8712,
+      "completedShare": 0.8069
     }
   ],
   "requestTypes": [
     {
       "name": "Road Pothole / Road Damage",
-      "requests": 24387,
-      "completed": 22317,
-      "completedShare": 0.9151
+      "requests": 25033,
+      "completed": 23008,
+      "completedShare": 0.9191
     },
     {
       "name": "Property Standards and Maintenance Violations",
-      "requests": 15684,
-      "completed": 10026,
-      "completedShare": 0.6393
+      "requests": 17653,
+      "completed": 11876,
+      "completedShare": 0.6727
     },
     {
       "name": "Residential Bin Lid Damaged",
-      "requests": 14623,
-      "completed": 14064,
-      "completedShare": 0.9618
+      "requests": 16196,
+      "completed": 15789,
+      "completedShare": 0.9749
+    },
+    {
+      "name": "Injured - Wildlife",
+      "requests": 13046,
+      "completed": 11400,
+      "completedShare": 0.8738
+    },
+    {
+      "name": "General Pruning",
+      "requests": 11992,
+      "completed": 1185,
+      "completedShare": 0.0988
     },
     {
       "name": "Tree Emergency Clean-Up",
-      "requests": 11294,
-      "completed": 6872,
-      "completedShare": 0.6085
+      "requests": 11855,
+      "completed": 7942,
+      "completedShare": 0.6699
+    },
+    {
+      "name": "Pick up Dead Wildlife",
+      "requests": 11478,
+      "completed": 9043,
+      "completedShare": 0.7879
     },
     {
       "name": "Sidewalk Snow Clearing Required",
       "requests": 11262,
-      "completed": 11126,
-      "completedShare": 0.9879
-    },
-    {
-      "name": "Injured - Wildlife",
-      "requests": 11098,
-      "completed": 9747,
-      "completedShare": 0.8783
-    },
-    {
-      "name": "General Pruning",
-      "requests": 10993,
-      "completed": 958,
-      "completedShare": 0.0871
+      "completed": 11128,
+      "completedShare": 0.9881
     },
     {
       "name": "Road Plowing Request",
       "requests": 10933,
-      "completed": 10788,
-      "completedShare": 0.9867
+      "completed": 10816,
+      "completedShare": 0.9893
     },
     {
-      "name": "Pick up Dead Wildlife",
-      "requests": 9655,
-      "completed": 7551,
-      "completedShare": 0.7821
+      "name": "Amplified or Musical Instrument Noise",
+      "requests": 7346,
+      "completed": 6441,
+      "completedShare": 0.8768
     },
     {
       "name": "Driveway Blocked By Plowed Snowbank",
       "requests": 6956,
-      "completed": 6661,
-      "completedShare": 0.9576
-    },
-    {
-      "name": "Amplified or Musical Instrument Noise",
-      "requests": 6675,
-      "completed": 5571,
-      "completedShare": 0.8346
+      "completed": 6665,
+      "completedShare": 0.9582
     },
     {
       "name": "Long Grass and Prohibited Plants on Private Property",
-      "requests": 6558,
-      "completed": 3322,
-      "completedShare": 0.5066
+      "requests": 6784,
+      "completed": 3775,
+      "completedShare": 0.5565
     }
   ],
   "divisions": [
     {
       "name": "Transportation Services",
-      "requests": 147658,
-      "completed": 126202,
-      "completedShare": 0.8547
+      "requests": 155776,
+      "completed": 133648,
+      "completedShare": 0.8579
     },
     {
       "name": "Solid Waste Management Services",
-      "requests": 102768,
-      "completed": 85526,
-      "completedShare": 0.8322
+      "requests": 112841,
+      "completed": 94733,
+      "completedShare": 0.8395
     },
     {
       "name": "Municipal Licensing & Standards",
-      "requests": 97517,
-      "completed": 70909,
-      "completedShare": 0.7271
+      "requests": 110878,
+      "completed": 82926,
+      "completedShare": 0.7479
     },
     {
       "name": "Environment",
-      "requests": 37735,
-      "completed": 14487,
-      "completedShare": 0.3839
+      "requests": 40580,
+      "completed": 16641,
+      "completedShare": 0.4101
     },
     {
       "name": "Toronto Water",
-      "requests": 34317,
-      "completed": 22189,
-      "completedShare": 0.6466
+      "requests": 38018,
+      "completed": 24831,
+      "completedShare": 0.6531
     },
     {
       "name": "Parks and Recreation",
-      "requests": 7202,
-      "completed": 5189,
-      "completedShare": 0.7205
+      "requests": 7982,
+      "completed": 5940,
+      "completedShare": 0.7442
     },
     {
       "name": "311",
-      "requests": 3410,
-      "completed": 3065,
-      "completedShare": 0.8988
+      "requests": 3649,
+      "completed": 3282,
+      "completedShare": 0.8994
     }
   ]
 }
